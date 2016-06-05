@@ -27,4 +27,4 @@ You need therefore to:
 Now you are good to go, and all you need to do is to specify the "Start" and "Stop" scripts to be executed for your node.
 
 Create a new slave, or edit yours if you already have one.
-You will have a "Launch method" specific for on-demand slaves: this one lets you specify the "Start" and "Stop" scripts, and on top of that you will be able to specify the "conventional" connection method for reaching the slave.
+You will have a **"Launch method"** specific for on-demand slaves: this one lets you specify the "Start" and "Stop" scripts, and on top of that you will be able to **specify the "conventional" connection** method for reaching the slave after it has been started.
