@@ -19,9 +19,9 @@ Similar plugins that can help you as well are:
 Right now, you cannot directly select this plugin from Jenkins as it's not an official plugin.
 You need therefore to:
 - set up a build environment with Maven (as described [here](https://wiki.jenkins-ci.org/display/JENKINS/Plugin+tutorial#Plugintutorial-SettingUpEnvironment), section "Setting Up Environment")
-- download the sources of this plugin ("git clone https://github.com/peppelan/on-demand-slave.git" or just get [the zip](https://github.com/peppelan/on-demand-slave/archive/master.zip)) 
-- run "mvn clean install" to build the plugin
-- save the ".hpi" file that has been created in the "target" folder into the $JENKINS_HOME/plugins folder. You will need to restart Jenkins afterwards 
+- download the sources of this plugin (`git clone https://github.com/peppelan/on-demand-slave.git` or just get [the zip](https://github.com/peppelan/on-demand-slave/archive/master.zip)) 
+- run `mvn clean install` to build the plugin
+- save the ".hpi" file that has been created in the "target" folder into the `$JENKINS_HOME/plugins` folder. You will need to restart Jenkins afterwards 
 
 # How to use it
 Now you are good to go, and all you need to do is to specify the "Start" and "Stop" scripts to be executed for your node.
