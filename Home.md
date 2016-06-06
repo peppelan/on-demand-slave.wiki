@@ -33,3 +33,4 @@ You will have a **"Launch method" (1)** specific for on-demand slaves: this one 
 You will likely also want to specify that you want this node to be online only when Jenkins needs it (5).
 
 ![](https://goldfishtips.files.wordpress.com/2016/06/tnchjqntvj.png)
+([enlarge this image](https://goldfishtips.files.wordpress.com/2016/06/tnchjqntvj.png))
