@@ -28,9 +28,9 @@ Now you are good to go, and all you need to do is to specify the "Start" and "St
 
 Create a new slave, or edit yours if you already have one.
 
-You will have a **"Launch method" (1)** specific for on-demand slaves: this one lets you specify the "Start" (2) and "Stop" (3) scripts, and on top of that you will be able to **specify the "conventional" connection (4)** method for reaching the slave after it has been started.
+You will have a **"Launch method" (1)** specific for on-demand slaves: this one lets you specify the "Start" **(2)** and "Stop" **(3)** scripts, and on top of that you will be able to **specify the "conventional" connection (4)** method for reaching the slave after it has been started.
 
-You will likely also want to specify that you want this node to be online only when Jenkins needs it (5).
+You will likely also want to specify that you want this node to be online only when Jenkins needs it **(5)**.
 
 ![](https://goldfishtips.files.wordpress.com/2016/06/tnchjqntvj.png)
 ([enlarge this image](https://goldfishtips.files.wordpress.com/2016/06/tnchjqntvj.png))
