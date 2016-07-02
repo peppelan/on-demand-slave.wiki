@@ -1,3 +1,6 @@
+# Deprecated
+This project has been merged into the Jenkins [Slave setup plugin](https://wiki.jenkins-ci.org/display/JENKINS/Slave+Setup+Plugin#SlaveSetupPlugin-ondemand)
+
 # What is this project for?
 First of all, welcome.
 
